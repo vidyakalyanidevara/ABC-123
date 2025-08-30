@@ -1,0 +1,30 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>StudyMate</h1>
+        <p>AI-Powered PDF-Based Q&A System for Students</p>
+    </header>
+    <main>
+        <section class="upload-section">
+            <h2>Upload PDF</h2>
+            <input type="file" id="pdf-upload" accept=".pdf">
+            <button id="upload-btn">Upload</button>
+        </section>
+        <section class="chat-section">
+            <h2>Ask a Question</h2>
+            <input type="text" id="question-input" placeholder="Type your question here...">
+            <button id="ask-btn">Ask</button>
+            <div id="chat-log"></div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
